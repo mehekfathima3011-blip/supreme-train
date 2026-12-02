@@ -13,3 +13,4 @@ I am a beginner exploring Github
 -Understand Commits 
 -Learn Branches 
 -Learn Pull Requests
+I am learning GitHub and VS Code!
